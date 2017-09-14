@@ -8,3 +8,9 @@ With the power of UML!
 
 Here we should have different page for every system of this project  
 [[Creature|Creature_class]]
+[[Item|Item_class]]
+[[Game|Game_system]]
+[[UI|User_Interface]]
+[[Filework|OS_interface]]
+[[FIGHT|Combat_system]]
+[[Daily|Daily_system]]
