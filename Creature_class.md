@@ -1,5 +1,5 @@
 
-First diagram of this project.  
+First [[diagram|https://github.com/Schmel924/LCS_Flow/blob/master/Creature_Class.xml]] of this project.  
 It shows us that Class Creature was actually not bad-written.  
 Neat usage of other classes (Weapon, Armor, Skill, Attribute, Augmentation are the ones i saw immediately). 
 It has many dependencies, and some of them may entangle too much, however they are carefully contained here and in Item folder.  
