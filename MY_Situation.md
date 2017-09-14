@@ -6,7 +6,7 @@ Most of the time i can spend on this kind of thing is during dayjob hours. Becau
 
 Some may say that there are also nights and weekends, but my newborn son and wife are very against it. I managed to put umbrello in background during evening one day, and it made some nice class descriptions. But i can't do it on stable day-to-day basis.  
  
-Back to Dayjob: i manage to find ways of subvert infosec policies a bit. I managed to get git_bash. I put mingw and make executables in same folder. I rewrite env myself. I contraband some .dll and .lib from home. And now i can at least compile. At least [[Liberal_crime_squad|https://github.com/Schmel924/Liberal-Crime-Squad/tree/Dayjob]].  
+Back to Dayjob: i manage to find ways to subvert infosec policies a bit. I managed to get git_bash. I put mingw and make executables in same folder. I rewrite env myself. I contraband some .dll and .lib from home. And now i can at least compile. At least [[Liberal_crime_squad|https://github.com/Schmel924/Liberal-Crime-Squad/tree/Dayjob]].  
 
 After a while i find interest in helping LCS and expand my knowledge of programming. And that's when i activated my account on bay12forums to start talking with IsaacG. And after several weeks of blind head-into-wall-bashing i came up with idea of making UML diagrams to help me and (i hope) LCS community. 
 
