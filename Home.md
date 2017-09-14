@@ -7,6 +7,7 @@ As for now it is one of many side projects orbiting LCS, trying to untangle it.
 With the power of UML!
 
 NB! I open these xml files with <https://www.draw.io/>
+[[Full Disclosure||MY_situation]]
 
 Here we should have different page for every system of this project  
 [[Creature|Creature_class]]  
