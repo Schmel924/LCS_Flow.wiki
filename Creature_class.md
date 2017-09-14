@@ -13,18 +13,18 @@ Why Augmentation::get_associated_attribute is colored in red? Because i didn't f
 
 ## Ad. Info:
 ### Depends on:  
-* Class Weapon
-* Class Armor
-* Class Clip
+* Class [[Weapon|Item_class]]
+* Class [[Armor|Item_class]]
+* Class [[Clip|Item_class]]
 * Class Skill
 * Class Attribute
 * Class Augmentation
 
 ### Non-Transparently Depends on:  
-* Class Item (Parent of Weapon, Armor, Clip)
-* Class CMarkup (in one of Constructors and method showxml)
+* Class [[Item|Item_class]] (Parent of Weapon, Armor, Clip)
+* Class CMarkup for xml
 
 ### Is dependence for:
 * Class Unique_Creatures
-* Game
+* presumably a lot
 
